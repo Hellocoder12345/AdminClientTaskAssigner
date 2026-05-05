@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "scripts": {
     "postinstall": "npm run install:api && npm run install:client && npm run prisma:generate",
-    "install:api": "cd api && npm install",
-    "install:client": "cd client && npm install",
+    "install:api": "cd api && npm install --include=dev",
+    "install:client": "cd client && npm install --include=dev",
     "prisma:generate": "cd api && npx prisma generate",
     "build": "npm run build:api && npm run build:client",
     "build:api": "cd api && npm run build",
